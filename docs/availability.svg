@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="24" viewBox="0 0 590 24" role="img" aria-labelledby="title">
+  <title id="title">I’m open to researcher and engineer roles in robotics and AI safety.</title>
+  <style>
+    text { fill: #b91c1c; font: 700 16px "Segoe UI", Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) { text { fill: #ff7b72; } }
+  </style>
+  <text x="0" y="18">I’m open to researcher and engineer roles in robotics and AI safety.</text>
+</svg>
