@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 140" width="160" height="140">
+<title>A sound wave over a moonlit landscape</title>
+<defs>
+  <linearGradient id="sky" x2=".23" y2="1">
+    <stop stop-color="#182746"/><stop offset=".38" stop-color="#4c4b80"/>
+    <stop offset=".72" stop-color="#d07991"/><stop offset="1" stop-color="#ffd892"/>
+  </linearGradient>
+  <linearGradient id="lake" x2="0" y2="1">
+    <stop stop-color="#7a79ac"/><stop offset="1" stop-color="#182748"/>
+  </linearGradient>
+  <linearGradient id="wave">
+    <stop stop-color="#7ae0f1"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#ffce8e"/>
+  </linearGradient>
+</defs>
+<path d="M0 0H160V109H0Z" fill="url(#sky)"/>
+<path d="M0 19Q28 66 66 35T161 12V4Q105 2 69 27T0 7Z" fill="#66eedf" opacity=".14"/>
+<path d="M0 22Q30 66 64 41T161 11V4Q107 6 69 34T0 16Z" fill="#75e5ea" opacity=".15"/>
+<path d="M16 16h2M37 26h1M47 14h1M89 15h2M72 8h1M57 25h1M140 28h2M132 14h1M121 48h2M147 59h1M75 45h1M14 50h1M98 42h2" stroke="#ffe9c0" stroke-linecap="round" stroke-width="1.6"/>
+<circle cx="113" cy="30" r="19" fill="#ffe0cb" opacity=".17"/>
+<circle cx="113" cy="30" r="12" fill="#fff3d6"/>
+<path d="M0 84L22 68L47 89L58 83L86 99L112 83L127 90L160 73V113H0Z" fill="#6c537c"/>
+<path d="M0 72L21 84L27 80L60 98L75 107L98 100L122 91L130 95L160 71V110H0Z" fill="#2d3153"/>
+<path d="M0 108H160V140H0Z" fill="url(#lake)"/>
+<path d="M36 112H77M130 114H91M60 119H101M80 123H120M33 128H64" stroke="#f7c2c1" stroke-width="1.5" opacity=".55"/>
+<path d="M0 87L20 100L40 106L59 111L22 115L0 126M160 91L139 100L107 108L140 110L160 118M160 120L120 134L99 140H160Z" fill="#172744"/>
+<path d="M10 65V69M16 63V71M22 60V74M28 56V78M34 61V73M40 50V84M46 42V92M52 56V78M58 48V86M64 59V75M70 63V71M76 54V80M82 39V95M88 49V85M94 55V79M100 61V73M106 56V78M112 59V75M118 51V83M124 57V77M130 62V72M136 59V75M142 63V71M148 65V69" stroke="url(#wave)" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 140" width="160" height="140">
+<title>Translating between mathematical language and formal proofs</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#edd6ae"/><stop offset="1" stop-color="#b7caba"/>
+  </linearGradient>
+  <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse">
+    <path d="M0 13V0H13" stroke="#456d69" stroke-width=".8" opacity=".28" fill="none"/>
+  </pattern>
+</defs>
+<path d="M0 0H160V140H0Z" fill="url(#bg)"/>
+<path d="M0 0H160V140H0Z" fill="url(#grid)"/>
+<g transform="translate(14 24) rotate(-8 32 43)">
+  <rect x="2" y="4" width="66" height="88" rx="4" fill="#466963" opacity=".26"/>
+  <rect width="66" height="88" rx="4" fill="#fffdf2" stroke="#d1bc97"/>
+  <path d="M11 14H41" stroke="#c25433" stroke-width="4"/>
+  <path d="M11 25H54M11 32H50M11 39H45M11 51H54M11 58H47M11 65H53M11 72H37" stroke="#647675" stroke-width="2.7"/>
+</g>
+<g transform="translate(82 32) rotate(7 32 43)">
+  <rect x="2" y="4" width="65" height="88" rx="4" fill="#162c30" opacity=".23"/>
+  <rect width="65" height="88" rx="4" fill="#19444c" stroke="#15363c"/>
+  <path d="M9 12H20M24 12H29M33 12H45M9 19H17M20 19H42" stroke-width="2.5" stroke="#78ded3"/>
+  <path d="M20 28H43L44 35H41L39 31H26L35 42L25 54H40L43 48H46L44 58H19V56L30 43L20 30Z" fill="#fff9dc"/>
+  <path d="M9 68H21M26 68H40M45 68H53M16 75H29M34 75H47" stroke-width="2.6" stroke="#ffc68b"/>
+</g>
+<circle cx="79" cy="70" r="20.5" fill="#082c3d" opacity=".2"/>
+<circle cx="79" cy="68" r="19.5" fill="#c25531" stroke="#fff4de" stroke-width="2.3"/>
+<path d="M67 63H90L84 57M90 73H67L73 79" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

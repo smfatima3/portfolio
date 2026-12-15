@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 140" width="160" height="140">
+<title>Privacy across a network of cooperating agents</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#182c4e"/><stop offset="1" stop-color="#3e3267"/>
+  </linearGradient>
+  <linearGradient id="metal" x2=".95" y2="1">
+    <stop stop-color="#ffdd91"/><stop offset="1" stop-color="#ff9b56"/>
+  </linearGradient>
+  <g id="node">
+    <circle r="16.5" fill="#76f3e4" opacity=".14"/>
+    <circle r="11.5" fill="#30516b" stroke="#8bf4e7" stroke-width="1.8"/>
+    <circle r="5.2" fill="#8bf4e7"/>
+  </g>
+  <g id="net" fill="none">
+    <path d="M80 18L133 44V97L80 122L27 97V44Z" stroke="#a5bceb" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M80 18V122M27 44L133 97M27 97L133 44" stroke="#9bacdf" stroke-width="1.8"/>
+    <path d="M27 44L80 122L133 44ZM80 18L27 97H133Z" stroke="#8993be" stroke-width="1" opacity=".55"/>
+  </g>
+</defs>
+<path d="M0 0H160V140H0Z" fill="url(#bg)"/>
+<circle cx="80" cy="70" r="72" stroke="#847eb6" fill="none" opacity=".35"/>
+<path d="M0 27L27 44L0 66M0 126L27 97L0 86M160 27L133 44L160 66M160 126L133 97L160 86M37 0L80 18L123 0M37 140L80 122L123 140" fill="none" stroke="#96abde" opacity=".65"/>
+<use xlink:href="#net"/>
+<use xlink:href="#node" x="80" y="18"/><use xlink:href="#node" x="133" y="44"/>
+<use xlink:href="#node" x="133" y="97"/><use xlink:href="#node" x="80" y="122"/>
+<use xlink:href="#node" x="27" y="97"/><use xlink:href="#node" x="27" y="44"/>
+<circle cx="80" cy="70" r="33" fill="#172745" stroke="#b6a5ed" stroke-width="1.8"/>
+<path d="M67 69V59A13 13 0 0 1 93 59V69" fill="none" stroke="#ffdfa0" stroke-width="6"/>
+<rect x="60" y="63" width="40" height="29" rx="5" fill="url(#metal)"/>
+<circle cx="80" cy="75" r="4.8" fill="#393250"/>
+<path d="M80 75V83" stroke="#393250" stroke-width="5.4" stroke-linecap="round"/>
+</svg>
