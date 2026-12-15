@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive Privacy-Preserving Hierarchical Coordination for Multi-Robot Systems | Maryam Fatima</title>
+  <meta name="description" content="How can a team of robots coordinate decisions without sharing every local observation?">
+  <link rel="canonical" href="https://smfatima3.github.io/projects/private-coordination/">
+  <link rel="stylesheet" href="../project.css">
+</head>
+<body>
+  <nav aria-label="Portfolio">
+    <div><a href="/">Maryam Fatima</a><a href="/#papers">← Selected publications</a></div>
+  </nav>
+  <main>
+    <header>
+      <img src="/images/publications/robot-coordination.svg" alt="" width="160" height="140">
+      <div>
+        <h1>Adaptive Privacy-Preserving Hierarchical Coordination for Multi-Robot Systems</h1>
+        <p>Maryam Fatima</p>
+        <p class="venue">ICML 2026 · WiML Symposium · accepted contribution</p>
+        <ul class="resources" aria-label="Project resources">
+          <li><a href="https://sites.google.com/wimlworkshop.org/wimlsymposium-2026/">Symposium</a></li>
+          <li><a href="https://www.linkedin.com/posts/smfatima_icml2026-machinelearning-aisafety-activity-7470787759796965376-qrg-">Announcement</a></li>
+        </ul>
+      </div>
+    </header>
+    <div class="summary">
+<h2>What does a robot team need to share?</h2>
+      <p>In a hierarchy, individual robots make local decisions while a coordinator allocates work across the team. My research asks how much information needs to pass between those levels and when the team can rely on a less detailed report.</p>
+      <h2>A coordination example</h2>
+      <p>Imagine two robots choosing which one should collect an item. One robot observes a blocked aisle. The coordinator could ask for a complete route, an estimated arrival time, or a simple indication of whether the robot can meet the deadline.</p>
+      <p>Which report is sufficient depends on the decision. If only one robot can arrive in time, a yes-or-no answer may settle the assignment. If both can meet the deadline, the coordinator may need more detail to choose between them.</p>
+      <h2>Related studies</h2>
+      <p>Two separate projects examine how limited information affects robot teams in simulation.</p>
+      <ul>
+        <li><a href="/Multi-Robot-coordination/">Warehouse coordination</a> explores when a private report from a peer helps a robot meet a delivery deadline.</li>
+        <li><a href="/Privacy-perserving-multi-robot-coordination/">From Private Shared State to Fleet Performance</a> examines when changes in task assignments reduce fleet throughput.</li>
+      </ul>
+    </div>
+  </main>
+  <footer><a href="/#papers">All selected publications</a> · <a href="/#contact">Contact Maryam Fatima</a></footer>
+</body>
+</html>
